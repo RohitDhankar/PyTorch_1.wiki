@@ -1,1 +1,1 @@
-this is the FOOTER of PAGE -2
+test FOOTER seems to get replicated on each PAGE
